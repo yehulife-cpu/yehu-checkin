@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>예후 출첵 포인트 · YEHU LIFE</title>
+<meta name="description" content="매일 출석체크로 추모·장례 할인 포인트를 쌓아 보세요. (비현금 · 자사 서비스 할인 전용)">
+<meta name="theme-color" content="#241538">
+<link rel="canonical" href="https://yehulife-cpu.github.io/yehu-checkin/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="YEHU LIFE">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://yehulife-cpu.github.io/yehu-checkin/">
+<meta property="og:title" content="예후 출첵 포인트 · YEHU LIFE">
+<meta property="og:description" content="매일 출석체크로 추모·장례 할인 포인트를 쌓아 보세요. (비현금 · 자사 서비스 할인 전용)">
+<meta property="og:image" content="https://yehulife-cpu.github.io/yehu-checkin/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="예후 출첵 포인트 · YEHU LIFE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="예후 출첵 포인트 · YEHU LIFE">
+<meta name="twitter:description" content="매일 출석체크로 추모·장례 할인 포인트를 쌓아 보세요. (비현금 · 자사 서비스 할인 전용)">
+<meta name="twitter:image" content="https://yehulife-cpu.github.io/yehu-checkin/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23241538'/%3E%3Cpolygon points='20,5 33,15 20,35 7,15' fill='none' stroke='%23e8c97a' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* 왕실 딥퍼플 벨벳 + 샴페인 골드 다이아몬드 스탬프 테마 */
+
+:root {
+  --velvet-deep: #180e24;
+  --velvet: #241538;
+  --velvet-lift: #301d4a;
+  --velvet-line: rgba(232, 201, 122, 0.28);
+  --gold: #e8c97a;
+  --gold-bright: #f8e7b5;
+  --gold-dark: #9c7a2e;
+  --ivory: #fbf7ee;
+  --ivory-dim: #d8cce6;
+  --rose: #e3a7b8;
+  --mint: #9fe0c4;
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at 18% 0%, #3d2160 0%, var(--velvet) 44%, var(--velvet-deep) 100%);
+  color: var(--ivory);
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+  overflow-x: hidden;
+}
+
+body {
+  padding: 16px 16px calc(32px + env(safe-area-inset-bottom));
+}
+
+.wrap {
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+/* Header */
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-gem {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+}
+
+.brand-text h1 {
+  margin: 0;
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--gold-bright);
+  line-height: 1.2;
+}
+
+.brand-text p {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--ivory-dim);
+}
+
+.safe-pill {
+  flex: 0 0 auto;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold-bright);
+  border: 1px solid var(--velvet-line);
+  background: rgba(232, 201, 122, 0.10);
+  padding: 6px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Velvet Pass Hero */
+.hero {
+  position: relative;
+  border: 1px solid rgba(232, 201, 122, 0.48);
+  border-radius: 22px;
+  padding: 20px 18px 18px;
+  background:
+    radial-gradient(circle at 85% 18%, rgba(248, 231, 181, 0.16) 0%, rgba(248, 231, 181, 0) 52%),
+    linear-gradient(155deg, rgba(64, 34, 96, 0.94), rgba(30, 16, 48, 0.98));
+  box-shadow: 0 18px 42px rgba(8, 3, 15, 0.55), inset 0 1px 0 rgba(255, 240, 198, 0.25);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.hero-top {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.balance-label {
+  font-size: 14px;
+  color: var(--ivory-dim);
+  margin: 0 0 4px;
+}
+
+.balance-num {
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--gold-bright);
+  line-height: 1.05;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.balance-unit {
+  font-size: 22px;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.balance-num.pop {
+  animation: numPop 0.45s cubic-bezier(0.22, 1.35, 0.4, 1);
+}
+
+@keyframes numPop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.1); color: #fff4cc; }
+  100% { transform: scale(1); }
+}
+
+.streak-box {
+  text-align: right;
+  font-size: 14px;
+  color: var(--ivory-dim);
+  line-height: 1.4;
+}
+
+.streak-box strong {
+  color: var(--gold-bright);
+  font-size: 18px;
+}
+
+/* Primary Stamp Button */
+.stamp-cta {
+  width: 100%;
+  min-height: 58px;
+  margin-top: 16px;
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #211234;
+  background: linear-gradient(135deg, #f9ebb9 0%, #e5c26c 52%, #cfa349 100%);
+  box-shadow: 0 10px 24px rgba(232, 201, 122, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: transform 0.14s ease, filter 0.14s ease;
+}
+
+.stamp-cta:active { transform: scale(0.975); filter: brightness(0.96); }
+
+.stamp-cta.done {
+  background: rgba(232, 201, 122, 0.14);
+  color: var(--gold-bright);
+  border: 1px solid rgba(232, 201, 122, 0.5);
+  box-shadow: none;
+}
+
+/* 7-day Stamp Strip */
+.strip-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 18px 0 10px;
+  font-size: 14px;
+  color: var(--ivory-dim);
+}
+
+.strip-head strong { color: var(--gold-bright); }
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.stamp-slot {
+  appearance: none;
+  border: 1px dashed rgba(232, 201, 122, 0.34);
+  background: rgba(24, 14, 36, 0.45);
+  border-radius: 13px;
+  min-height: 76px;
+  padding: 6px 2px;
+  color: var(--ivory-dim);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+}
+
+.stamp-slot.today:not(.stamped) {
+  border: 2px solid var(--gold);
+  background: rgba(232, 201, 122, 0.12);
+  animation: pulseGold 2s ease-in-out infinite;
+}
+
+@keyframes pulseGold {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(232, 201, 122, 0.25); }
+  50% { box-shadow: 0 0 0 6px rgba(232, 201, 122, 0); }
+}
+
+.stamp-slot.stamped {
+  border-style: solid;
+  border-color: var(--gold);
+  background: linear-gradient(160deg, rgba(232, 201, 122, 0.24), rgba(156, 122, 46, 0.18));
+  color: var(--gold-bright);
+}
+
+.stamp-slot.stamped .seal {
+  animation: stampLand 0.4s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+@keyframes stampLand {
+  0% { transform: scale(1.9) rotate(-18deg); opacity: 0.2; }
+  70% { transform: scale(0.92) rotate(4deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.slot-day { font-size: 12px; font-weight: 600; }
+.slot-pts { font-size: 11px; font-weight: 700; color: var(--gold); }
+.seal { width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; }
+
+/* Navigation tabs */
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 14px;
+}
+
+.tab-btn {
+  min-height: 46px;
+  border-radius: 13px;
+  border: 1px solid var(--velvet-line);
+  background: rgba(36, 21, 56, 0.65);
+  color: var(--ivory-dim);
+  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: var(--gold);
+  color: #211234;
+  border-color: var(--gold-bright);
+}
+
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* Responsive 2-column on wide windows */
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 760px) {
+  .grid-two { grid-template-columns: 1fr 1fr; }
+}
+
+/* Rows / Items */
+.section-card {
+  background: rgba(36, 21, 56, 0.86);
+  border: 1px solid var(--velvet-line);
+  border-radius: 18px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 12px;
+  border-radius: 14px;
+  background: rgba(24, 14, 36, 0.55);
+  border: 1px solid rgba(232, 201, 122, 0.18);
+  margin-bottom: 10px;
+}
+
+.item-row:last-child { margin-bottom: 0; }
+
+.item-info { min-width: 0; flex: 1; }
+.item-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ivory);
+  line-height: 1.3;
+}
+.item-sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ivory-dim);
+  line-height: 1.35;
+}
+
+.action-btn {
+  flex: 0 0 auto;
+  min-width: 88px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--gold);
+  background: rgba(232, 201, 122, 0.16);
+  color: var(--gold-bright);
+  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.action-btn:active { transform: scale(0.96); }
+
+.action-btn.primary {
+  background: linear-gradient(135deg, #f8e7b5, #dfb960);
+  color: #211234;
+  border-color: transparent;
+}
+
+.action-btn.done {
+  background: rgba(159, 224, 196, 0.14);
+  border-color: rgba(159, 224, 196, 0.45);
+  color: var(--mint);
+}
+
+.action-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* Monthly calendar */
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  text-align: center;
+}
+
+.cal-dow {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ivory-dim);
+  padding: 4px 0 6px;
+}
+
+.cal-cell {
+  min-height: 42px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--ivory-dim);
+  background: rgba(24, 14, 36, 0.35);
+  border: 1px solid transparent;
+}
+
+.cal-cell.empty { background: transparent; }
+.cal-cell.today { border-color: var(--gold); color: var(--ivory); font-weight: 700; }
+.cal-cell.hit {
+  background: rgba(232, 201, 122, 0.24);
+  border-color: var(--gold);
+  color: var(--gold-bright);
+  font-weight: 700;
+}
+
+.cal-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  margin-top: 2px;
+}
+
+/* Vouchers */
+.voucher-item {
+  border: 1px dashed rgba(232, 201, 122, 0.55);
+  border-radius: 13px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  background: rgba(232, 201, 122, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.voucher-name { font-size: 15px; font-weight: 700; color: var(--gold-bright); }
+.voucher-date { font-size: 12px; color: var(--ivory-dim); margin-top: 2px; }
+.voucher-tag {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--mint);
+  border: 1px solid rgba(159, 224, 196, 0.45);
+  padding: 4px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* Links row */
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.mini-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--velvet-line);
+  background: rgba(24, 14, 36, 0.5);
+  color: var(--gold-bright);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Legal notice footer */
+.footer-note {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--velvet-line);
+  background: rgba(18, 9, 28, 0.72);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ivory-dim);
+}
+
+.footer-note strong { color: var(--gold-bright); }
+
+.reset-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.ghost-btn {
+  background: transparent;
+  border: 1px solid rgba(216, 204, 230, 0.28);
+  color: var(--ivory-dim);
+  border-radius: 10px;
+  min-height: 40px;
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom));
+  transform: translateX(-50%) translateY(90px);
+  background: #f8e7b5;
+  color: #1f1130;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 12px 18px;
+  border-radius: 999px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  transition: transform 0.28s cubic-bezier(0.2, 1.3, 0.4, 1), opacity 0.2s ease;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 50;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+}
+.toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+/* In-page modal */
+.modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 5, 18, 0.72);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 60;
+}
+.modal-bg.open { display: flex; }
+.modal {
+  width: 100%;
+  max-width: 360px;
+  background: #2b1840;
+  border: 1px solid rgba(232, 201, 122, 0.55);
+  border-radius: 20px;
+  padding: 20px;
+  color: var(--ivory);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+}
+.modal h3 {
+  margin: 0 0 8px;
+  font-family: 'Noto Serif KR', 'Pretendard Variable', serif;
+  color: var(--gold-bright);
+  font-size: 19px;
+}
+.modal p { margin: 0 0 16px; font-size: 15px; line-height: 1.5; color: var(--ivory-dim); }
+.modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-row">
+    <div class="brand">
+      <svg class="brand-gem" viewBox="0 0 40 40" aria-hidden="true">
+        <defs>
+          <linearGradient id="gGem" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#fff4cc"/>
+            <stop offset="50%" stop-color="#e8c97a"/>
+            <stop offset="100%" stop-color="#b48932"/>
+          </linearGradient>
+        </defs>
+        <polygon points="20,4 34,15 20,36 6,15" fill="none" stroke="url(#gGem)" stroke-width="2.2"/>
+        <polyline points="6,15 34,15" fill="none" stroke="url(#gGem)" stroke-width="1.6"/>
+        <polyline points="13,15 20,4 27,15 20,36 13,15" fill="rgba(248,231,181,0.14)" stroke="url(#gGem)" stroke-width="1.4"/>
+      </svg>
+      <div class="brand-text">
+        <h1>예후 출첵 포인트</h1>
+        <p>YEHU LIFE · 매일 쌓는 추모·장례 할인 포인트</p>
+      </div>
+    </div>
+    <span class="safe-pill">비현금 전용</span>
+  </div>
+
+  <!-- Velvet Stamp Pass -->
+  <section class="hero" aria-label="내 포인트 패스">
+    <div class="hero-top">
+      <div>
+        <p class="balance-label">보유 포인트 (할인 전용)</p>
+        <div class="balance-num" id="balanceDisplay">
+          <span id="balanceVal">0</span><span class="balance-unit">P</span>
+        </div>
+      </div>
+      <div class="streak-box">
+        <div>연속 출석 <strong id="streakVal">0일</strong></div>
+        <div id="todayLabel"></div>
+      </div>
+    </div>
+
+    <button class="stamp-cta" id="checkInBtn" type="button">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+        <polygon points="12,2 21,9 12,22 3,9" fill="currentColor" opacity="0.9"/>
+      </svg>
+      <span id="checkInText">오늘 출석 도장 찍기 · +100P</span>
+    </button>
+
+    <div class="strip-head">
+      <span>7일 연속 출석 스탬프</span>
+      <strong>7일째 보너스 +500P</strong>
+    </div>
+    <div class="week-grid" id="weekGrid"></div>
+  </section>
+
+  <!-- Tabs -->
+  <nav class="tabs" role="tablist">
+    <button class="tab-btn active" type="button" data-tab="missions">미션 적립</button>
+    <button class="tab-btn" type="button" data-tab="rewards">할인 교환</button>
+    <button class="tab-btn" type="button" data-tab="calendar">출석 달력</button>
+  </nav>
+
+  <!-- Tab 1: Missions -->
+  <section class="panel active" id="panel-missions">
+    <div class="section-card">
+      <h2 class="section-title">한 번에 더 쌓는 포인트</h2>
+      <div id="missionList"></div>
+    </div>
+  </section>
+
+  <!-- Tab 2: Rewards -->
+  <section class="panel" id="panel-rewards">
+    <div class="grid-two">
+      <div class="section-card">
+        <h2 class="section-title">자사 서비스 할인 교환</h2>
+        <div id="rewardList"></div>
+      </div>
+      <div class="section-card">
+        <h2 class="section-title">내 할인권 보관함</h2>
+        <div id="voucherList"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 3: Calendar -->
+  <section class="panel" id="panel-calendar">
+    <div class="section-card">
+      <h2 class="section-title">
+        <span id="calTitle"></span>
+        <span style="font-size:14px;color:var(--gold);font-family:'Pretendard',sans-serif;" id="calCount"></span>
+      </h2>
+      <div class="cal-grid" id="calGrid"></div>
+    </div>
+  </section>
+
+  <section class="section-card">
+    <h2 class="section-title">예후라이프 상담 · 안내</h2>
+    <p class="item-sub" style="margin-top:0;">포인트 사용·사전장례의향서·생체보석 상담은 대표번호로 바로 연결돼요.</p>
+    <div class="link-row">
+      <a class="mini-link" href="tel:1811-8211">대표번호 1811-8211</a>
+      <a class="mini-link" href="https://youtube.com/@%EC%A0%95%EC%84%A0%EC%9C%A0%EC%98%88%ED%9B%84" target="_blank" rel="noopener">유튜브 채널 보기</a>
+    </div>
+  </section>
+
+  <footer class="footer-note">
+    <strong>안내 (법적 안전 기준)</strong><br>
+    예후 포인트는 <strong>현금 환급·외부 양도·거래소 상장이 불가</strong>하며, 주식회사 예후라이프 및 제휴 서비스의 <strong>할인·혜택 전용</strong>으로만 쓰이는 멤버십 포인트입니다.
+    <div class="reset-row">
+      <span>YEHU LIFE · 시연용 초기화 가능</span>
+      <button class="ghost-btn" id="resetBtn" type="button">시연 초기화</button>
+    </div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">확인</h3>
+    <p id="modalDesc"></p>
+    <div class="modal-actions">
+      <button class="action-btn" id="modalCancel" type="button">취소</button>
+      <button class="action-btn primary" id="modalOk" type="button">확인</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  const MISSIONS = [
+    { id: 'intent',  title: '사전장례의향서 작성', sub: '내 마지막 의사를 미리 남겨 두면 바로 적립', pts: 5000 },
+    { id: 'invite',  title: '가족·지인 1명 초대', sub: '함께 준비하는 분과 링크를 나누면 둘 다 적립', pts: 3000 },
+    { id: 'youtube', title: '유튜브 채널 구독·공유', sub: '산분장·생체보석 숏츠 채널 구독 완료', pts: 1000 },
+    { id: 'shorts',  title: '오늘의 숏츠 시청', sub: '작은 장례·산분장 안내 영상 1편 시청', pts: 300 }
+  ];
+
+  const REWARDS = [
+    { id: 'consult', title: '우선 상담 예약권', sub: '대표번호 전담 1:1 맞춤 상담 배정', cost: 1000 },
+    { id: 'archive', title: 'AI 추모관 1만 원 할인권', sub: '디지털 기억 아카이브 제작비 즉시 차감', cost: 5000 },
+    { id: 'biogem',  title: '생체보석·기억함 3만 원 할인권', sub: '소중한 탄소 보석·기억함 제작 할인', cost: 15000 },
+    { id: 'flower',  title: '무빈소 입관 생화 업그레이드', sub: '품격 있는 계절 생화 장식 무료 추가', cost: 20000 }
+  ];
+
+  const K_CHECK = 'checkin:';
+  const K_MISSION = 'mission:';
+  const K_VOUCHER = 'voucher:';
+
+  function todayParts() {
+    const now = new Date();
+    const y = now.getFullYear();
+    const m = now.getMonth() + 1;
+    const d = now.getDate();
+    return { now, y, m, d, key: fmtDate(y, m, d) };
+  }
+
+  function fmtDate(y, m, d) {
+    return y + '-' + String(m).padStart(2, '0') + '-' + String(d).padStart(2, '0');
+  }
+
+  function shiftDate(dateObj, delta) {
+    const x = new Date(dateObj.getFullYear(), dateObj.getMonth(), dateObj.getDate() + delta);
+    return fmtDate(x.getFullYear(), x.getMonth() + 1, x.getDate());
+  }
+
+  function getCheckedDates() {
+    const out = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(K_CHECK) && localStorage.getItem(k) === '1') {
+        out.push(k.slice(K_CHECK.length));
+      }
+    }
+    return out.sort();
+  }
+
+  function getStreak() {
+    const t = todayParts();
+    const set = new Set(getCheckedDates());
+    let streak = 0;
+    let cursor = set.has(t.key) ? 0 : -1;
+    while (set.has(shiftDate(t.now, cursor))) {
+      streak++;
+      cursor--;
+    }
+    return streak;
+  }
+
+  function calcEarned() {
+    const dates = getCheckedDates();
+    let total = 0;
+    // Daily check-in + 7-day bonus blocks
+    const set = new Set(dates);
+    dates.forEach((ds) => {
+      total += 100;
+    });
+    // Consecutive 7-day bonuses computed chronologically
+    let run = 0;
+    let prev = null;
+    dates.forEach((ds) => {
+      if (prev) {
+        const p = prev.split('-').map(Number);
+        const c = ds.split('-').map(Number);
+        const diff = (new Date(c[0], c[1]-1, c[2]) - new Date(p[0], p[1]-1, p[2])) / 86400000;
+        run = diff === 1 ? run + 1 : 1;
+      } else {
+        run = 1;
+      }
+      if (run % 7 === 0) total += 500;
+      prev = ds;
+    });
+    MISSIONS.forEach((m) => {
+      if (localStorage.getItem(K_MISSION + m.id) === '1') total += m.pts;
+    });
+    return total;
+  }
+
+  function getVouchers() {
+    const list = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(K_VOUCHER)) {
+        try {
+          const obj = JSON.parse(localStorage.getItem(k));
+          if (obj && obj.cost) list.push(Object.assign({ key: k }, obj));
+        } catch (e) {}
+      }
+    }
+    return list.sort((a, b) => (b.at || '').localeCompare(a.at || ''));
+  }
+
+  function calcBalance() {
+    const spent = getVouchers().reduce((s, v) => s + Number(v.cost || 0), 0);
+    return Math.max(0, calcEarned() - spent);
+  }
+
+  function diamondSvg(filled) {
+    if (filled) {
+      return '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">' +
+        '<polygon points="12,2 21,9 12,22 3,9" fill="#f8e7b5" stroke="#cfa349" stroke-width="1.3"/>' +
+        '<polyline points="7.5,11.5 10.6,14.6 16.5,8.7" fill="none" stroke="#241538" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    }
+    return '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">' +
+      '<polygon points="12,3 20,9.5 12,21 4,9.5" fill="none" stroke="rgba(232,201,122,0.45)" stroke-width="1.5"/></svg>';
+  }
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const el = document.getElementById('toast');
+    el.textContent = msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
+  }
+
+  let modalAction = null;
+  function openModal(title, desc, okText, onOk) {
+    document.getElementById('modalTitle').textContent = title;
+    document.getElementById('modalDesc').textContent = desc;
+    document.getElementById('modalOk').textContent = okText;
+    modalAction = onOk;
+    document.getElementById('modalBg').classList.add('open');
+  }
+
+  function closeModal() {
+    document.getElementById('modalBg').classList.remove('open');
+    modalAction = null;
+  }
+
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalBg').addEventListener('click', (e) => {
+    if (e.target.id === 'modalBg') closeModal();
+  });
+  document.getElementById('modalOk').addEventListener('click', () => {
+    const fn = modalAction;
+    closeModal();
+    if (fn) fn();
+  });
+
+  function animateBalance() {
+    const b = document.getElementById('balanceDisplay');
+    b.classList.remove('pop');
+    void b.offsetWidth;
+    b.classList.add('pop');
+  }
+
+  function doCheckIn() {
+    const t = todayParts();
+    if (localStorage.getItem(K_CHECK + t.key) === '1') {
+      showToast('오늘은 이미 출석 도장을 찍었어요 ✨');
+      return;
+    }
+    localStorage.setItem(K_CHECK + t.key, '1');
+    const streak = getStreak();
+    animateBalance();
+    render();
+    if (streak > 0 && streak % 7 === 0) {
+      showToast('🎉 7일 연속 출석 달성! 보너스 +500P 적립!');
+    } else {
+      showToast('출석 완료! +100P 적립됐어요 ✨');
+    }
+  }
+
+  function render() {
+    const t = todayParts();
+    const dowNames = ['일', '월', '화', '수', '목', '금', '토'];
+    const checkedToday = localStorage.getItem(K_CHECK + t.key) === '1';
+    const streak = getStreak();
+    const balance = calcBalance();
+
+    document.getElementById('balanceVal').textContent = balance.toLocaleString('ko-KR');
+    document.getElementById('streakVal').textContent = streak + '일';
+    document.getElementById('todayLabel').textContent = t.m + '월 ' + t.d + '일 (' + dowNames[t.now.getDay()] + ')';
+
+    const btn = document.getElementById('checkInBtn');
+    const btnText = document.getElementById('checkInText');
+    if (checkedToday) {
+      btn.classList.add('done');
+      btnText.textContent = '오늘 출석 완료 · 내일 또 만나요';
+    } else {
+      btn.classList.remove('done');
+      btnText.textContent = '오늘 출석 도장 찍기 · +100P';
+    }
+
+    // 7-day strip showing current cycle progress
+    const weekGrid = document.getElementById('weekGrid');
+    weekGrid.innerHTML = '';
+    const filledCount = checkedToday ? ((streak - 1) % 7) + 1 : (streak % 7);
+    const todaySlot = checkedToday ? filledCount : filledCount + 1;
+    for (let i = 1; i <= 7; i++) {
+      const slot = document.createElement('button');
+      slot.type = 'button';
+      const isStamped = i <= filledCount;
+      const isToday = !checkedToday && i === todaySlot;
+      slot.className = 'stamp-slot' + (isStamped ? ' stamped' : '') + (isToday ? ' today' : '');
+      slot.innerHTML =
+        '<span class="slot-day">' + i + '일</span>' +
+        '<span class="seal">' + diamondSvg(isStamped) + '</span>' +
+        '<span class="slot-pts">' + (i === 7 ? '+500' : '+100') + '</span>';
+      slot.addEventListener('click', () => {
+        if (isToday) doCheckIn();
+        else if (isStamped) showToast(i + '일차 도장 완료!');
+        else showToast('매일 하나씩 채워 7일째 +500P 받아 가세요!');
+      });
+      weekGrid.appendChild(slot);
+    }
+
+    // Missions
+    const mList = document.getElementById('missionList');
+    mList.innerHTML = '';
+    MISSIONS.forEach((m) => {
+      const done = localStorage.getItem(K_MISSION + m.id) === '1';
+      const row = document.createElement('div');
+      row.className = 'item-row';
+      row.innerHTML =
+        '<div class="item-info">' +
+          '<p class="item-title">' + m.title + '</p>' +
+          '<p class="item-sub">' + m.sub + '</p>' +
+        '</div>';
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'action-btn' + (done ? ' done' : ' primary');
+      b.textContent = done ? '완료됨' : '+' + m.pts.toLocaleString('ko-KR') + 'P';
+      b.addEventListener('click', () => {
+        if (done) {
+          showToast('이미 적립된 미션이에요');
+          return;
+        }
+        localStorage.setItem(K_MISSION + m.id, '1');
+        animateBalance();
+        render();
+        showToast(m.title + ' 완료! +' + m.pts.toLocaleString('ko-KR') + 'P');
+      });
+      row.appendChild(b);
+      mList.appendChild(row);
+    });
+
+    // Rewards
+    const rList = document.getElementById('rewardList');
+    rList.innerHTML = '';
+    REWARDS.forEach((r) => {
+      const can = balance >= r.cost;
+      const row = document.createElement('div');
+      row.className = 'item-row';
+      row.innerHTML =
+        '<div class="item-info">' +
+          '<p class="item-title">' + r.title + '</p>' +
+          '<p class="item-sub">' + r.sub + '</p>' +
+        '</div>';
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'action-btn' + (can ? ' primary' : '');
+      b.disabled = !can;
+      b.textContent = r.cost.toLocaleString('ko-KR') + 'P';
+      b.addEventListener('click', () => {
+        openModal(
+          r.title + ' 교환',
+          r.cost.toLocaleString('ko-KR') + 'P를 사용해 할인권을 발급할까요?\n(비현금 · 예후라이프 서비스 할인 전용)',
+          '발급하기',
+          () => {
+            const vid = K_VOUCHER + Date.now();
+            localStorage.setItem(vid, JSON.stringify({
+              id: r.id,
+              title: r.title,
+              cost: r.cost,
+              at: t.key
+            }));
+            animateBalance();
+            render();
+            showToast('할인권이 보관함에 들어갔어요!');
+          }
+        );
+      });
+      row.appendChild(b);
+      rList.appendChild(row);
+    });
+
+    // Vouchers
+    const vList = document.getElementById('voucherList');
+    const vouchers = getVouchers();
+    vList.innerHTML = '';
+    if (vouchers.length === 0) {
+      vList.innerHTML = '<p class="item-sub" style="margin:6px 0;">아직 발급한 할인권이 없어요. 포인트를 모아 원하는 혜택을 교환해 보세요.</p>';
+    } else {
+      vouchers.forEach((v) => {
+        const div = document.createElement('div');
+        div.className = 'voucher-item';
+        div.innerHTML =
+          '<div>' +
+            '<div class="voucher-name">' + v.title + '</div>' +
+            '<div class="voucher-date">발급일 ' + v.at + ' · ' + Number(v.cost).toLocaleString('ko-KR') + 'P</div>' +
+          '</div>' +
+          '<span class="voucher-tag">사용 가능</span>';
+        vList.appendChild(div);
+      });
+    }
+
+    // Calendar
+    const calTitle = document.getElementById('calTitle');
+    const calCount = document.getElementById('calCount');
+    const calGrid = document.getElementById('calGrid');
+    calTitle.textContent = t.y + '년 ' + t.m + '월 출석부';
+    calGrid.innerHTML = '';
+    dowNames.forEach((n) => {
+      const h = document.createElement('div');
+      h.className = 'cal-dow';
+      h.textContent = n;
+      calGrid.appendChild(h);
+    });
+    const firstDow = new Date(t.y, t.m - 1, 1).getDay();
+    const lastDay = new Date(t.y, t.m, 0).getDate();
+    const checkedSet = new Set(getCheckedDates());
+    let monthHits = 0;
+    for (let i = 0; i < firstDow; i++) {
+      const e = document.createElement('div');
+      e.className = 'cal-cell empty';
+      calGrid.appendChild(e);
+    }
+    for (let d = 1; d <= lastDay; d++) {
+      const dk = fmtDate(t.y, t.m, d);
+      const hit = checkedSet.has(dk);
+      if (hit) monthHits++;
+      const c = document.createElement('div');
+      c.className = 'cal-cell' + (dk === t.key ? ' today' : '') + (hit ? ' hit' : '');
+      c.innerHTML = '<span>' + d + '</span>' + (hit ? '<span class="cal-dot"></span>' : '');
+      calGrid.appendChild(c);
+    }
+    calCount.textContent = '이번 달 ' + monthHits + '일';
+  }
+
+  document.getElementById('checkInBtn').addEventListener('click', doCheckIn);
+
+  document.querySelectorAll('.tab-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.dataset.tab;
+      document.querySelectorAll('.tab-btn').forEach((b) => b.classList.toggle('active', b === btn));
+      document.querySelectorAll('.panel').forEach((p) => p.classList.toggle('active', p.id === 'panel-' + target));
+      sessionStorage.setItem('yehu_tab', target);
+    });
+  });
+
+  const savedTab = sessionStorage.getItem('yehu_tab');
+  if (savedTab) {
+    const tbtn = document.querySelector('.tab-btn[data-tab="' + savedTab + '"]');
+    if (tbtn) tbtn.click();
+  }
+
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    openModal(
+      '시연 초기화',
+      '저장된 출석·미션·할인권 기록을 모두 비우고 처음 화면으로 돌릴까요?',
+      '초기화',
+      () => {
+        const keys = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && (k.startsWith(K_CHECK) || k.startsWith(K_MISSION) || k.startsWith(K_VOUCHER))) keys.push(k);
+        }
+        keys.forEach((k) => localStorage.removeItem(k));
+        render();
+        showToast('깔끔하게 초기화됐어요');
+      }
+    );
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

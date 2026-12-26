@@ -1,2 +1,9 @@
-# yehu-checkin
-yehu-checkin
+# 예후 출첵 포인트 · YEHU LIFE
+
+매일 출석 도장을 찍고 추모·장례 할인 포인트를 쌓아 자사 서비스 할인권으로 교환하는 독립 웹 페이지입니다.
+
+- 사이트: https://yehulife-cpu.github.io/yehu-checkin/
+- 구성: `index.html` (단일 페이지), `og-image.png` (카카오톡·SNS 공유 미리보기 이미지)
+- 저장 방식: 방문자 브라우저의 `localStorage`에만 저장됩니다(서버 전송 없음).
+- 안내: 예후 포인트는 현금 환급·외부 양도·거래소 상장이 불가하며, 주식회사 예후라이프 및 제휴 서비스의 할인·혜택 전용으로만 쓰이는 멤버십 포인트입니다.
+- 문의: YEHU LIFE · 1811-8211

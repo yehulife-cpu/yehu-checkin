@@ -954,7 +954,7 @@ body {
       </span>
       <span class="product-info">
         <span class="product-tag">대표 상품 · 한성김치</span>
-        <span class="product-name">한성김치 명품 포기김치 5.5kg</span>
+        <span class="product-name">한성김치 국내산명품 포기김치 5.5kg</span>
         <span class="product-sub">국내산 원재료 · 전통 숙성 · 명절·효도 선물</span>
         <span class="product-price-row"><span class="price-was">정가 예시 49,000원</span><span class="price-now">최대 5,000P 할인</span></span>
         <span class="product-demo">시연용 예시 상품 · 실제 판매 아님</span>
@@ -1020,7 +1020,7 @@ body {
   </section>
 
   <!-- Kimchi detail view (demo) -->
-  <section class="view" id="view-kimchi" aria-label="한성김치 명품 포기김치 5.5kg 상세">
+  <section class="view" id="view-kimchi" aria-label="한성김치 국내산명품 포기김치 5.5kg 상세">
     <div class="sub-head">
       <button class="back-btn" id="kimchiBackBtn" type="button">← 효도몰로</button>
       <span class="my-points-pill">내 포인트 <strong id="kimchiBalance">0P</strong></span>
@@ -1049,7 +1049,7 @@ body {
       </div>
       <div class="product-hero-info">
         <span class="product-tag">대표 상품 · 한성김치 · 시연용 예시 상품</span>
-        <h2 class="view-title">한성김치 명품 포기김치 5.5kg</h2>
+        <h2 class="view-title">한성김치 국내산명품 포기김치 5.5kg</h2>
         <p class="view-sub">국내산 원재료 · 전통 숙성 · 가정·명절·효도 선물</p>
       </div>
     </div>
@@ -1577,12 +1577,12 @@ body {
     const t = todayParts();
     openModal(
       '할인권 미리 발급',
-      '한성김치 명품 포기김치 5.5kg에 ' + fmtPts(applied) + '를 적용한 할인권을 보관함에 넣을까요?\n현금 결제 예상액 ' + fmtWon(KIMCHI_PRICE - applied) + ' · 100% 포인트 전액 결제는 불가해요.\n(시연용 · 실제 결제는 진행되지 않아요)',
+      '한성김치 국내산명품 포기김치 5.5kg에 ' + fmtPts(applied) + '를 적용한 할인권을 보관함에 넣을까요?\n현금 결제 예상액 ' + fmtWon(KIMCHI_PRICE - applied) + ' · 100% 포인트 전액 결제는 불가해요.\n(시연용 · 실제 결제는 진행되지 않아요)',
       '발급하기',
       () => {
         localStorage.setItem(K_VOUCHER + Date.now(), JSON.stringify({
           id: 'kimchi',
-          title: '한성김치 명품 포기김치 5.5kg 할인권',
+          title: '한성김치 국내산명품 포기김치 5.5kg 할인권',
           cost: applied,
           at: t.key
         }));

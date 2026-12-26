@@ -779,6 +779,38 @@ body {
 .price-row.discount strong { color: var(--mint); }
 .price-row.total { border-top: 1px dashed rgba(232, 201, 122, 0.3); padding-top: 8px; margin-top: 2px; font-size: 15px; font-weight: 700; color: var(--gold-bright); }
 .price-row.total strong { font-family: 'Noto Serif KR', 'Pretendard Variable', serif; font-size: 26px; font-weight: 700; color: var(--gold-bright); }
+/* Payment method selector (demo) */
+.pay-sub { margin: -6px 0 10px; font-size: 13px; color: var(--ivory-dim); }
+.pay-methods {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(232, 201, 122, 0.45);
+  background: rgba(8, 28, 22, 0.45);
+}
+.pay-methods-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.pay-methods-brand { font-family: 'Noto Serif KR', 'Pretendard Variable', serif; font-size: 17px; font-weight: 700; color: var(--gold-bright); }
+.pay-methods-label { font-size: 13px; font-weight: 700; color: var(--ivory-dim); }
+.method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.method-btn {
+  min-height: 48px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--velvet-line);
+  background: rgba(8, 28, 22, 0.5);
+  color: var(--ivory-dim);
+  font-family: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.method-btn:active { transform: scale(0.97); }
+.method-btn.active {
+  border-color: var(--gold);
+  background: linear-gradient(135deg, rgba(232, 201, 122, 0.26), rgba(156, 122, 46, 0.18));
+  color: var(--gold-bright);
+  box-shadow: 0 0 0 1px rgba(232, 201, 122, 0.35), 0 6px 16px rgba(3, 10, 8, 0.35);
+}
 .full-btn { width: 100%; margin-top: 12px; min-height: 52px; font-size: 16px; }
 .link-btn { font-family: inherit; cursor: pointer; }
 .pay-rule {
@@ -1065,7 +1097,8 @@ body {
     </div>
 
     <div class="section-card">
-      <h3 class="section-title">내 포인트 적용</h3>
+      <h3 class="section-title">예후페이 · 포인트 + 간편결제</h3>
+      <p class="pay-sub">자사 충전금 없는 안전한 PG 연동 시연</p>
       <div class="apply-row">
         <label class="apply-toggle" for="applyToggle">
           <input type="checkbox" id="applyToggle" checked>
@@ -1084,6 +1117,20 @@ body {
         <div class="price-row total"><span>현금 결제 예상액</span><strong id="priceFinal">49,000원</strong></div>
       </div>
       <p class="pay-rule" style="margin-top:12px;margin-bottom:0;"><strong>결제 원칙</strong> · 100% 포인트 전액 결제 불가<br>반드시 <strong>포인트(일부 할인) + 현금(나머지 결제)</strong> 복합 결제예요.</p>
+
+      <div class="pay-methods" role="group" aria-label="예후페이 결제수단 선택">
+        <div class="pay-methods-head">
+          <span class="pay-methods-brand">예후페이</span>
+          <span class="pay-methods-label">결제수단 선택</span>
+        </div>
+        <div class="method-grid" id="methodGrid">
+          <button type="button" class="method-btn active" data-method="신용·체크카드" aria-pressed="true">신용·체크카드</button>
+          <button type="button" class="method-btn" data-method="현금(계좌이체)" aria-pressed="false">현금(계좌이체)</button>
+          <button type="button" class="method-btn" data-method="네이버페이" aria-pressed="false">네이버페이</button>
+          <button type="button" class="method-btn" data-method="토스페이" aria-pressed="false">토스페이</button>
+        </div>
+        <p class="fine-print">실제 결제 연동 전 시연 화면 · 주문/결제 문의 1811-8211</p>
+      </div>
 
       <button class="action-btn primary full-btn" id="issueKimchiVoucherBtn" type="button">예후 포인트 할인권 미리 발급</button>
       <p class="fine-print">할인권은 내 할인권 보관함에 저장돼요. 실제 카드 결제·외부 결제 연동은 없어요. (시연용)</p>
@@ -1391,7 +1438,7 @@ body {
             }));
             animateBalance();
             render();
-            showToast('할인권이 보관함에 들어갔어요!');
+            showToast('할인권이 보관함에 들어갔어요 · ' + kimchiPayMethod);
           }
         );
       });
@@ -1412,7 +1459,7 @@ body {
         div.innerHTML =
           '<div>' +
             '<div class="voucher-name">' + v.title + '</div>' +
-            '<div class="voucher-date">발급일 ' + v.at + ' · ' + Number(v.cost).toLocaleString('ko-KR') + 'P</div>' +
+            '<div class="voucher-date">발급일 ' + v.at + ' · ' + Number(v.cost).toLocaleString('ko-KR') + 'P' + (v.method ? ' · ' + v.method : '') + (v.cash ? ' · 현금 ' + Number(v.cash).toLocaleString('ko-KR') + '원' : '') + '</div>' +
           '</div>' +
           '<span class="voucher-tag">사용 가능</span>';
         vList.appendChild(div);
@@ -1492,6 +1539,7 @@ body {
   const KIMCHI_MAX_POINTS = 5000;
   let kimchiApplyOn = true;
   let kimchiSliderVal = null;
+  let kimchiPayMethod = '신용·체크카드';
 
   function fmtWon(n) { return n.toLocaleString('ko-KR') + '원'; }
   function fmtPts(n) { return n.toLocaleString('ko-KR') + 'P'; }
@@ -1577,14 +1625,16 @@ body {
     const t = todayParts();
     openModal(
       '할인권 미리 발급',
-      '한성김치 국내산명품 포기김치 5.5kg에 ' + fmtPts(applied) + '를 적용한 할인권을 보관함에 넣을까요?\n현금 결제 예상액 ' + fmtWon(KIMCHI_PRICE - applied) + ' · 100% 포인트 전액 결제는 불가해요.\n(시연용 · 실제 결제는 진행되지 않아요)',
+      '한성김치 국내산명품 포기김치 5.5kg에 ' + fmtPts(applied) + '를 적용한 할인권을 보관함에 넣을까요?\n현금 결제 예상액 ' + fmtWon(KIMCHI_PRICE - applied) + ' · 결제수단: ' + kimchiPayMethod + '\n100% 포인트 전액 결제는 불가해요. (시연용 · 실제 결제는 진행되지 않아요)',
       '발급하기',
       () => {
         localStorage.setItem(K_VOUCHER + Date.now(), JSON.stringify({
           id: 'kimchi',
           title: '한성김치 국내산명품 포기김치 5.5kg 할인권',
           cost: applied,
-          at: t.key
+          at: t.key,
+          method: kimchiPayMethod,
+          cash: KIMCHI_PRICE - applied
         }));
         render();
         renderKimchiView(true);
@@ -1613,6 +1663,16 @@ body {
     renderKimchiView(false);
   });
   document.getElementById('issueKimchiVoucherBtn').addEventListener('click', issueKimchiVoucher);
+  document.querySelectorAll('.method-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      kimchiPayMethod = btn.dataset.method;
+      document.querySelectorAll('.method-btn').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    });
+  });
 
   render();
 })();

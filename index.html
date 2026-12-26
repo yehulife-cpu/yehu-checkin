@@ -1024,7 +1024,7 @@ body {
       <span class="product-arrow" aria-hidden="true">›</span>
     </button>
 
-    <button class="product-card" type="button" data-demo-product="생체보석·기억함">
+    <button class="product-card" type="button" data-demo-product="생체보석·기억함 (1캐럿)" data-demo-desc="580만 원 (예정 · 박스 단품 가격 미정 · 상담 문의)&#10;시연용 예시 상품이에요. 자세한 상담은 대표번호 1811-8211로 연락 주세요.">
       <span class="product-thumb" aria-hidden="true">
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <defs>
@@ -1043,9 +1043,9 @@ body {
       </span>
       <span class="product-info">
         <span class="product-tag">효도 · 선물</span>
-        <span class="product-name">생체보석·기억함</span>
+        <span class="product-name">생체보석·기억함 (1캐럿)</span>
         <span class="product-sub">소중한 기억을 담은 탄소 보석과 기억함</span>
-        <span class="product-price-row"><span class="price-was">정가 예시 490,000원</span><span class="price-now">최대 5,000P 할인</span></span>
+        <span class="product-price-row"><span class="price-now">580만 원</span> <span class="price-was">(예정 · 박스 단품 가격 미정 · 상담 문의)</span></span>
         <span class="product-demo">시연용 예시 상품</span>
       </span>
       <span class="product-arrow" aria-hidden="true">›</span>
@@ -1653,7 +1653,7 @@ body {
   document.getElementById('kimchiBackBtn2').addEventListener('click', () => showView('mall'));
   document.querySelectorAll('[data-demo-product]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      openModal(btn.dataset.demoProduct, '시연용 예시 상품이에요. 자세한 상담은 대표번호 1811-8211로 연락 주세요.', '확인', null);
+      openModal(btn.dataset.demoProduct, btn.dataset.demoDesc || '시연용 예시 상품이에요. 자세한 상담은 대표번호 1811-8211로 연락 주세요.', '확인', null);
     });
   });
   document.getElementById('applyToggle').addEventListener('change', (e) => {

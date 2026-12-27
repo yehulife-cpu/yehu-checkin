@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>예후 출첵 포인트 · YEHU LIFE</title>
 <meta name="description" content="매일 출석체크로 추모·장례 할인 포인트를 쌓아 보세요. (비현금 · 자사 서비스 할인 전용)">
-<meta name="theme-color" content="#0d2b22">
+<meta name="theme-color" content="#F9F6F0">
 <link rel="canonical" href="https://yehulife-cpu.github.io/yehu-checkin/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="YEHU LIFE">
@@ -21,27 +21,34 @@
 <meta name="twitter:title" content="예후 출첵 포인트 · YEHU LIFE">
 <meta name="twitter:description" content="매일 출석체크로 추모·장례 할인 포인트를 쌓아 보세요. (비현금 · 자사 서비스 할인 전용)">
 <meta name="twitter:image" content="https://yehulife-cpu.github.io/yehu-checkin/og-image.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230d2b22'/%3E%3Cpolygon points='20,5 33,15 20,35 7,15' fill='none' stroke='%23e8c97a' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23F9F6F0'/%3E%3Cpolygon points='20,5 33,15 20,35 7,15' fill='%23FFFFFF' stroke='%231E4635' stroke-width='2.4'/%3E%3Cpolyline points='7,15 33,15' fill='none' stroke='%23B9934C' stroke-width='1.6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;700;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* 로열 딥에메랄드 그린 벨벳 + 샴페인 골드 다이아몬드 스탬프 테마 */
+/* 럭셔리 아이보리 크림 & 딥그린 멤버십 테마 · 샴페인/앤티크 골드 포인트 */
 
 :root {
-  --velvet-deep: #081c16;
-  --velvet: #0d2b22;
-  --velvet-lift: #143d30;
-  --velvet-line: rgba(232, 201, 122, 0.28);
-  --gold: #e8c97a;
-  --gold-bright: #f8e7b5;
-  --gold-dark: #9c7a2e;
-  --ivory: #fbf7ee;
-  --ivory-dim: #cfe3da;
-  --rose: #e3a7b8;
-  --mint: #9fe0c4;
+  --cream: #F9F6F0;
+  --cream-light: #FFFDF8;
+  --cream-deep: #F4EFE4;
+  --card: #FFFFFF;
+  --line: #E3D9C3;
+  --line-soft: #EEE6D5;
+  --green: #1E4635;
+  --green-dark: #163628;
+  --green-soft: #EDF3EF;
+  --green-line: #B9CEC1;
+  --gold: #B9934C;
+  --gold-light: #C8A45D;
+  --gold-ink: #7A5C22;
+  --gold-large: #A67F38;
+  --gold-tint: #FBF4E4;
+  --gold-tint-strong: #F6E9CB;
+  --ink: #242C26;
+  --muted: #696257;
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -50,8 +57,8 @@ html, body {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  background: radial-gradient(circle at 18% 0%, #1d5744 0%, #0d2b22 45%, #081c16 100%);
-  color: var(--ivory);
+  background: linear-gradient(180deg, var(--cream-light) 0%, var(--cream) 42%, var(--cream-deep) 100%);
+  color: var(--ink);
   font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   overflow-x: hidden;
 }
@@ -93,7 +100,7 @@ body {
   font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--gold-bright);
+  color: var(--green);
   line-height: 1.2;
 }
 
@@ -101,32 +108,33 @@ body {
   margin: 2px 0 0;
   font-size: 12.5px;
   letter-spacing: -0.01em;
-  color: var(--ivory-dim);
+  color: var(--muted);
   word-break: keep-all;
 }
 
 .safe-pill {
   flex: 0 0 auto;
   font-size: 12px;
-  font-weight: 600;
-  color: var(--gold-bright);
-  border: 1px solid var(--velvet-line);
-  background: rgba(232, 201, 122, 0.10);
+  font-weight: 700;
+  color: var(--green);
+  border: 1px solid var(--gold-light);
+  background: var(--card);
   padding: 6px 11px;
   border-radius: 999px;
   white-space: nowrap;
 }
 
-/* Velvet Pass Hero */
+/* Ivory Membership Pass Hero */
 .hero {
   position: relative;
-  border: 1px solid rgba(232, 201, 122, 0.48);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold-light);
   border-radius: 22px;
   padding: 20px 18px 18px;
   background:
-    radial-gradient(circle at 85% 18%, rgba(248, 231, 181, 0.16) 0%, rgba(248, 231, 181, 0) 52%),
-    linear-gradient(155deg, rgba(28, 79, 62, 0.94), rgba(10, 34, 26, 0.98));
-  box-shadow: 0 18px 42px rgba(3, 10, 8, 0.55), inset 0 1px 0 rgba(255, 240, 198, 0.25);
+    radial-gradient(circle at 88% 12%, rgba(200, 164, 93, 0.16) 0%, rgba(200, 164, 93, 0) 55%),
+    linear-gradient(160deg, #FFFFFF 0%, #FFFDF9 100%);
+  box-shadow: 0 14px 34px rgba(30, 70, 53, 0.10), inset 0 1px 0 #FFFFFF;
   overflow: hidden;
   margin-bottom: 16px;
 }
@@ -141,7 +149,7 @@ body {
 
 .balance-label {
   font-size: 14px;
-  color: var(--ivory-dim);
+  color: var(--muted);
   margin: 0 0 4px;
 }
 
@@ -150,7 +158,7 @@ body {
   font-size: 44px;
   font-weight: 700;
   letter-spacing: -0.03em;
-  color: var(--gold-bright);
+  color: var(--gold-large);
   line-height: 1.05;
   display: flex;
   align-items: baseline;
@@ -159,7 +167,7 @@ body {
 
 .balance-unit {
   font-size: 22px;
-  color: var(--gold);
+  color: var(--gold-large);
   font-weight: 600;
 }
 
@@ -169,23 +177,23 @@ body {
 
 @keyframes numPop {
   0% { transform: scale(1); }
-  45% { transform: scale(1.1); color: #fff4cc; }
+  45% { transform: scale(1.1); color: var(--green); }
   100% { transform: scale(1); }
 }
 
 .streak-box {
   text-align: right;
   font-size: 14px;
-  color: var(--ivory-dim);
+  color: var(--muted);
   line-height: 1.4;
 }
 
 .streak-box strong {
-  color: var(--gold-bright);
+  color: var(--green);
   font-size: 18px;
 }
 
-/* Primary Stamp Button */
+/* Primary Stamp Button (deep green) */
 .stamp-cta {
   width: 100%;
   min-height: 58px;
@@ -193,25 +201,25 @@ body {
   border: none;
   border-radius: 16px;
   cursor: pointer;
-  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   font-size: 18px;
   font-weight: 700;
-  color: #0d2b22;
-  background: linear-gradient(135deg, #f9ebb9 0%, #e5c26c 52%, #cfa349 100%);
-  box-shadow: 0 10px 24px rgba(232, 201, 122, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  color: #FFFFFF;
+  background: var(--green);
+  box-shadow: 0 10px 22px rgba(30, 70, 53, 0.26);
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  transition: transform 0.14s ease, filter 0.14s ease;
+  transition: transform 0.14s ease, background 0.14s ease;
 }
 
-.stamp-cta:active { transform: scale(0.975); filter: brightness(0.96); }
+.stamp-cta:active { transform: scale(0.975); background: var(--green-dark); }
 
 .stamp-cta.done {
-  background: rgba(232, 201, 122, 0.14);
-  color: var(--gold-bright);
-  border: 1px solid rgba(232, 201, 122, 0.5);
+  background: var(--green-soft);
+  color: var(--green);
+  border: 1px solid var(--green-line);
   box-shadow: none;
 }
 
@@ -222,10 +230,10 @@ body {
   align-items: center;
   margin: 18px 0 10px;
   font-size: 14px;
-  color: var(--ivory-dim);
+  color: var(--muted);
 }
 
-.strip-head strong { color: var(--gold-bright); }
+.strip-head strong { color: var(--green); }
 
 .week-grid {
   display: grid;
@@ -235,12 +243,12 @@ body {
 
 .stamp-slot {
   appearance: none;
-  border: 1px dashed rgba(232, 201, 122, 0.34);
-  background: rgba(8, 28, 22, 0.45);
+  border: 1px dashed #D6C7A5;
+  background: var(--gold-tint);
   border-radius: 13px;
   min-height: 76px;
   padding: 6px 2px;
-  color: var(--ivory-dim);
+  color: var(--muted);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -252,20 +260,21 @@ body {
 
 .stamp-slot.today:not(.stamped) {
   border: 2px solid var(--gold);
-  background: rgba(232, 201, 122, 0.12);
+  background: var(--gold-tint-strong);
+  color: var(--gold-ink);
   animation: pulseGold 2s ease-in-out infinite;
 }
 
 @keyframes pulseGold {
-  0%, 100% { box-shadow: 0 0 0 0 rgba(232, 201, 122, 0.25); }
-  50% { box-shadow: 0 0 0 6px rgba(232, 201, 122, 0); }
+  0%, 100% { box-shadow: 0 0 0 0 rgba(185, 147, 76, 0.32); }
+  50% { box-shadow: 0 0 0 6px rgba(185, 147, 76, 0); }
 }
 
 .stamp-slot.stamped {
   border-style: solid;
-  border-color: var(--gold);
-  background: linear-gradient(160deg, rgba(232, 201, 122, 0.24), rgba(156, 122, 46, 0.18));
-  color: var(--gold-bright);
+  border-color: var(--gold-light);
+  background: var(--gold-tint-strong);
+  color: var(--gold-ink);
 }
 
 .stamp-slot.stamped .seal {
@@ -279,7 +288,7 @@ body {
 }
 
 .slot-day { font-size: 12px; font-weight: 600; }
-.slot-pts { font-size: 11px; font-weight: 700; color: var(--gold); }
+.slot-pts { font-size: 11px; font-weight: 700; color: var(--gold-ink); }
 .seal { width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; }
 
 /* Navigation tabs */
@@ -293,19 +302,19 @@ body {
 .tab-btn {
   min-height: 46px;
   border-radius: 13px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(13, 43, 34, 0.65);
-  color: var(--ivory-dim);
-  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--muted);
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   font-size: 15px;
   font-weight: 700;
   cursor: pointer;
 }
 
 .tab-btn.active {
-  background: var(--gold);
-  color: #0d2b22;
-  border-color: var(--gold-bright);
+  background: var(--green);
+  color: #FFFFFF;
+  border-color: var(--green);
 }
 
 .panel { display: none; }
@@ -324,11 +333,12 @@ body {
 
 /* Rows / Items */
 .section-card {
-  background: rgba(13, 43, 34, 0.86);
-  border: 1px solid var(--velvet-line);
+  background: var(--card);
+  border: 1px solid var(--line);
   border-radius: 18px;
   padding: 16px;
   margin-bottom: 12px;
+  box-shadow: 0 6px 18px rgba(36, 44, 38, 0.05);
 }
 
 .section-title {
@@ -336,7 +346,7 @@ body {
   font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
   font-size: 18px;
   font-weight: 700;
-  color: var(--gold-bright);
+  color: var(--green);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -349,8 +359,8 @@ body {
   gap: 12px;
   padding: 14px 12px;
   border-radius: 14px;
-  background: rgba(8, 28, 22, 0.55);
-  border: 1px solid rgba(232, 201, 122, 0.18);
+  background: #FBF8F1;
+  border: 1px solid var(--line-soft);
   margin-bottom: 10px;
 }
 
@@ -361,13 +371,13 @@ body {
   margin: 0;
   font-size: 16px;
   font-weight: 700;
-  color: var(--ivory);
+  color: var(--ink);
   line-height: 1.3;
 }
 .item-sub {
   margin: 4px 0 0;
   font-size: 13px;
-  color: var(--ivory-dim);
+  color: var(--muted);
   line-height: 1.35;
 }
 
@@ -377,10 +387,10 @@ body {
   min-height: 44px;
   padding: 8px 14px;
   border-radius: 12px;
-  border: 1px solid var(--gold);
-  background: rgba(232, 201, 122, 0.16);
-  color: var(--gold-bright);
-  font-family: 'Pretendard Variable', 'Pretendard', sans-serif;
+  border: 1px solid var(--gold-light);
+  background: var(--gold-tint);
+  color: var(--gold-ink);
+  font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
@@ -389,15 +399,17 @@ body {
 .action-btn:active { transform: scale(0.96); }
 
 .action-btn.primary {
-  background: linear-gradient(135deg, #f8e7b5, #dfb960);
-  color: #0d2b22;
-  border-color: transparent;
+  background: var(--green);
+  color: #FFFFFF;
+  border-color: var(--green);
 }
 
+.action-btn.primary:active { background: var(--green-dark); }
+
 .action-btn.done {
-  background: rgba(159, 224, 196, 0.14);
-  border-color: rgba(159, 224, 196, 0.45);
-  color: var(--mint);
+  background: var(--green-soft);
+  border-color: var(--green-line);
+  color: var(--green);
 }
 
 .action-btn:disabled {
@@ -416,7 +428,7 @@ body {
 .cal-dow {
   font-size: 12px;
   font-weight: 700;
-  color: var(--ivory-dim);
+  color: var(--muted);
   padding: 4px 0 6px;
 }
 
@@ -428,17 +440,17 @@ body {
   align-items: center;
   justify-content: center;
   font-size: 14px;
-  color: var(--ivory-dim);
-  background: rgba(8, 28, 22, 0.35);
+  color: var(--muted);
+  background: #FBF8F1;
   border: 1px solid transparent;
 }
 
 .cal-cell.empty { background: transparent; }
-.cal-cell.today { border-color: var(--gold); color: var(--ivory); font-weight: 700; }
+.cal-cell.today { border-color: var(--green); color: var(--green); background: var(--card); font-weight: 700; }
 .cal-cell.hit {
-  background: rgba(232, 201, 122, 0.24);
-  border-color: var(--gold);
-  color: var(--gold-bright);
+  background: var(--gold-tint-strong);
+  border-color: var(--gold-light);
+  color: var(--gold-ink);
   font-weight: 700;
 }
 
@@ -446,30 +458,31 @@ body {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--gold-bright);
+  background: var(--gold);
   margin-top: 2px;
 }
 
 /* Vouchers */
 .voucher-item {
-  border: 1px dashed rgba(232, 201, 122, 0.55);
+  border: 1px dashed var(--gold-light);
   border-radius: 13px;
   padding: 12px 14px;
   margin-bottom: 8px;
-  background: rgba(232, 201, 122, 0.08);
+  background: var(--gold-tint);
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
 }
 
-.voucher-name { font-size: 15px; font-weight: 700; color: var(--gold-bright); }
-.voucher-date { font-size: 12px; color: var(--ivory-dim); margin-top: 2px; }
+.voucher-name { font-size: 15px; font-weight: 700; color: var(--green); }
+.voucher-date { font-size: 12px; color: var(--muted); margin-top: 2px; }
 .voucher-tag {
   font-size: 12px;
   font-weight: 700;
-  color: var(--mint);
-  border: 1px solid rgba(159, 224, 196, 0.45);
+  color: var(--green);
+  background: var(--green-soft);
+  border: 1px solid var(--green-line);
   padding: 4px 8px;
   border-radius: 999px;
   white-space: nowrap;
@@ -490,9 +503,9 @@ body {
   min-height: 44px;
   padding: 8px 14px;
   border-radius: 12px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(8, 28, 22, 0.5);
-  color: var(--gold-bright);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--green);
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -503,14 +516,14 @@ body {
   margin-top: 18px;
   padding: 14px 16px;
   border-radius: 14px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(6, 18, 14, 0.72);
+  border: 1px solid var(--line);
+  background: var(--card);
   font-size: 13px;
   line-height: 1.55;
-  color: var(--ivory-dim);
+  color: var(--muted);
 }
 
-.footer-note strong { color: var(--gold-bright); }
+.footer-note strong { color: var(--green); }
 
 .reset-row {
   display: flex;
@@ -522,8 +535,8 @@ body {
 
 .ghost-btn {
   background: transparent;
-  border: 1px solid rgba(207, 227, 218, 0.28);
-  color: var(--ivory-dim);
+  border: 1px solid #CFC4AE;
+  color: var(--muted);
   border-radius: 10px;
   min-height: 40px;
   padding: 6px 12px;
@@ -537,13 +550,13 @@ body {
   left: 50%;
   bottom: calc(20px + env(safe-area-inset-bottom));
   transform: translateX(-50%) translateY(90px);
-  background: #f8e7b5;
-  color: #0d2b22;
+  background: var(--green);
+  color: #FFFFFF;
   font-weight: 700;
   font-size: 15px;
   padding: 12px 18px;
   border-radius: 999px;
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 28px rgba(22, 54, 40, 0.35);
   transition: transform 0.28s cubic-bezier(0.2, 1.3, 0.4, 1), opacity 0.2s ease;
   opacity: 0;
   pointer-events: none;
@@ -557,7 +570,7 @@ body {
 .modal-bg {
   position: fixed;
   inset: 0;
-  background: rgba(4, 12, 10, 0.72);
+  background: rgba(22, 32, 27, 0.55);
   display: none;
   align-items: center;
   justify-content: center;
@@ -568,20 +581,20 @@ body {
 .modal {
   width: 100%;
   max-width: 360px;
-  background: #143d30;
-  border: 1px solid rgba(232, 201, 122, 0.55);
+  background: var(--card);
+  border: 1px solid var(--gold-light);
   border-radius: 20px;
   padding: 20px;
-  color: var(--ivory);
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgba(22, 40, 31, 0.28);
 }
 .modal h3 {
   margin: 0 0 8px;
-  font-family: 'Noto Serif KR', 'Pretendard Variable', serif;
-  color: var(--gold-bright);
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
+  color: var(--green);
   font-size: 19px;
 }
-.modal p { margin: 0 0 16px; font-size: 15px; line-height: 1.5; color: var(--ivory-dim); }
+.modal p { margin: 0 0 16px; font-size: 15px; line-height: 1.5; color: #4C564F; }
 .modal p { white-space: pre-line; word-break: keep-all; }
 .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 
@@ -592,9 +605,9 @@ body {
   margin: 0 0 16px;
   padding: 12px 16px;
   border-radius: 18px;
-  border: 1px solid var(--gold);
-  background: linear-gradient(135deg, rgba(232, 201, 122, 0.22), rgba(20, 61, 48, 0.92));
-  color: var(--gold-bright);
+  border: 1px solid var(--gold-light);
+  background: linear-gradient(135deg, #FFFFFF 0%, var(--gold-tint) 100%);
+  color: var(--green);
   font-family: inherit;
   display: flex;
   align-items: center;
@@ -602,12 +615,13 @@ body {
   gap: 12px;
   cursor: pointer;
   text-align: left;
+  box-shadow: 0 8px 20px rgba(122, 92, 34, 0.10);
 }
 .mall-cta:active { transform: scale(0.985); }
 .mall-cta-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.mall-cta-title { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; }
-.mall-cta-sub { font-size: 13px; color: var(--ivory-dim); font-weight: 600; }
-.mall-cta-arrow { flex: 0 0 auto; color: var(--gold); font-size: 24px; font-weight: 700; line-height: 1; }
+.mall-cta-title { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; color: var(--green); }
+.mall-cta-sub { font-size: 13px; color: var(--muted); font-weight: 600; }
+.mall-cta-arrow { flex: 0 0 auto; color: var(--gold-large); font-size: 24px; font-weight: 700; line-height: 1; }
 
 .view { display: none; }
 .view.active { display: block; }
@@ -617,9 +631,9 @@ body {
   min-height: 44px;
   padding: 8px 14px;
   border-radius: 12px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(8, 28, 22, 0.6);
-  color: var(--gold-bright);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--green);
   font-family: inherit;
   font-size: 15px;
   font-weight: 700;
@@ -628,26 +642,26 @@ body {
 .back-btn:active { transform: scale(0.97); }
 .my-points-pill {
   font-size: 14px;
-  color: var(--ivory-dim);
-  border: 1px solid var(--velvet-line);
-  background: rgba(232, 201, 122, 0.10);
+  color: var(--muted);
+  border: 1px solid var(--line);
+  background: var(--card);
   padding: 6px 12px;
   border-radius: 999px;
   white-space: nowrap;
 }
-.my-points-pill strong { color: var(--gold-bright); font-size: 16px; }
+.my-points-pill strong { color: var(--green); font-size: 16px; }
 .view-title {
   margin: 0 0 6px;
-  font-family: 'Noto Serif KR', 'Pretendard Variable', serif;
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--gold-bright);
+  color: var(--green);
   line-height: 1.3;
 }
-.view-sub { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: var(--ivory-dim); word-break: keep-all; }
-.view-sub strong { color: var(--gold-bright); }
-.fine-print { margin: 10px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--ivory-dim); word-break: keep-all; }
+.view-sub { margin: 0 0 14px; font-size: 14px; line-height: 1.5; color: var(--muted); word-break: keep-all; }
+.view-sub strong { color: var(--green); }
+.fine-print { margin: 10px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--muted); word-break: keep-all; }
 
 .product-card {
   width: 100%;
@@ -658,13 +672,14 @@ body {
   padding: 14px;
   margin-bottom: 12px;
   border-radius: 18px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(13, 43, 34, 0.86);
-  color: var(--ivory);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
   font-family: inherit;
   cursor: pointer;
+  box-shadow: 0 6px 16px rgba(36, 44, 38, 0.05);
 }
-.product-card.featured { border-color: var(--gold); box-shadow: 0 10px 26px rgba(3, 10, 8, 0.35); }
+.product-card.featured { border-color: var(--gold-light); box-shadow: 0 10px 24px rgba(122, 92, 34, 0.14); }
 .product-card:active { transform: scale(0.99); }
 .product-thumb {
   flex: 0 0 auto;
@@ -674,19 +689,19 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: radial-gradient(circle at 30% 20%, rgba(248, 231, 181, 0.16), rgba(8, 28, 22, 0.6));
-  border: 1px solid rgba(232, 201, 122, 0.25);
+  background: radial-gradient(circle at 30% 20%, #FFFDF8, var(--gold-tint));
+  border: 1px solid var(--line);
 }
 .product-thumb svg { width: 60px; height: 60px; }
 .product-info { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 3px; }
-.product-tag { font-size: 12px; font-weight: 700; color: var(--gold); }
-.product-name { font-size: 17px; font-weight: 800; color: var(--gold-bright); line-height: 1.3; word-break: keep-all; }
-.product-sub { font-size: 13px; color: var(--ivory-dim); line-height: 1.35; word-break: keep-all; }
+.product-tag { font-size: 12px; font-weight: 700; color: var(--gold-ink); }
+.product-name { font-size: 17px; font-weight: 800; color: var(--ink); line-height: 1.3; word-break: keep-all; }
+.product-sub { font-size: 13px; color: var(--muted); line-height: 1.35; word-break: keep-all; }
 .product-price-row { margin-top: 3px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
-.price-was { font-size: 13px; color: var(--ivory-dim); }
-.price-now { font-size: 15px; font-weight: 800; color: var(--mint); }
-.product-demo { font-size: 12px; color: var(--ivory-dim); }
-.product-arrow { flex: 0 0 auto; color: var(--gold); font-size: 26px; line-height: 1; }
+.price-was { font-size: 13px; color: var(--muted); }
+.price-now { font-size: 15px; font-weight: 800; color: var(--green); }
+.product-demo { font-size: 12px; color: var(--muted); }
+.product-arrow { flex: 0 0 auto; color: var(--gold-large); font-size: 26px; line-height: 1; }
 
 .product-hero {
   display: flex;
@@ -695,11 +710,11 @@ body {
   padding: 16px;
   border-radius: 20px;
   margin-bottom: 12px;
-  border: 1px solid rgba(232, 201, 122, 0.48);
+  border: 1px solid var(--gold-light);
   background:
-    radial-gradient(circle at 85% 18%, rgba(248, 231, 181, 0.16) 0%, rgba(248, 231, 181, 0) 52%),
-    linear-gradient(155deg, rgba(28, 79, 62, 0.94), rgba(10, 34, 26, 0.98));
-  box-shadow: 0 18px 42px rgba(3, 10, 8, 0.55), inset 0 1px 0 rgba(255, 240, 198, 0.25);
+    radial-gradient(circle at 88% 12%, rgba(200, 164, 93, 0.18) 0%, rgba(200, 164, 93, 0) 55%),
+    linear-gradient(160deg, #FFFFFF 0%, var(--gold-tint) 100%);
+  box-shadow: 0 14px 34px rgba(30, 70, 53, 0.08);
 }
 .product-illust {
   flex: 0 0 auto;
@@ -709,15 +724,15 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(8, 28, 22, 0.5);
-  border: 1px solid rgba(232, 201, 122, 0.25);
+  background: var(--card);
+  border: 1px solid var(--line);
 }
 .product-illust svg { width: 80px; height: 80px; }
 .product-hero-info { min-width: 0; flex: 1; }
 .product-hero-info .view-sub { margin-bottom: 0; }
 
 .feature-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; }
-.feature-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.45; color: var(--ivory); word-break: keep-all; }
+.feature-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; line-height: 1.45; color: var(--ink); word-break: keep-all; }
 .feature-list li::before {
   content: "";
   flex: 0 0 auto;
@@ -730,7 +745,7 @@ body {
 }
 
 .apply-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
-.apply-toggle { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; font-weight: 700; color: var(--ivory); cursor: pointer; position: relative; }
+.apply-toggle { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; font-weight: 700; color: var(--ink); cursor: pointer; position: relative; }
 .apply-toggle input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .switch {
   position: relative;
@@ -738,9 +753,9 @@ body {
   width: 52px;
   height: 30px;
   border-radius: 999px;
-  background: rgba(8, 28, 22, 0.8);
-  border: 1px solid var(--gold);
-  transition: background 0.15s ease;
+  background: #DDD4C2;
+  border: 1px solid var(--gold-light);
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
 .switch::after {
   content: "";
@@ -750,57 +765,58 @@ body {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--gold);
+  background: #FFFFFF;
+  box-shadow: 0 1px 3px rgba(36, 44, 38, 0.25);
   transition: transform 0.15s ease, background 0.15s ease;
 }
-.apply-toggle input:checked + .switch { background: var(--gold); }
-.apply-toggle input:checked + .switch::after { transform: translateX(22px); background: #0d2b22; }
-.apply-toggle input:focus-visible + .switch { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+.apply-toggle input:checked + .switch { background: var(--green); border-color: var(--green); }
+.apply-toggle input:checked + .switch::after { transform: translateX(22px); background: #FFFFFF; }
+.apply-toggle input:focus-visible + .switch { outline: 2px solid var(--green); outline-offset: 2px; }
 .apply-toggle input:disabled + .switch { opacity: 0.4; }
 .applied-pts {
-  font-family: 'Noto Serif KR', 'Pretendard Variable', serif;
+  font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif;
   font-size: 24px;
   font-weight: 700;
-  color: var(--gold-bright);
+  color: var(--gold-large);
 }
-.point-range { width: 100%; height: 44px; margin: 0; accent-color: var(--gold); cursor: pointer; }
+.point-range { width: 100%; height: 44px; margin: 0; accent-color: var(--green); cursor: pointer; }
 .point-range:disabled { opacity: 0.4; cursor: default; }
-.range-scale { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--ivory-dim); margin-top: -8px; }
+.range-scale { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--muted); margin-top: -8px; }
 
 .price-box {
   margin-top: 12px;
   padding: 12px 14px;
   border-radius: 14px;
-  background: rgba(8, 28, 22, 0.55);
-  border: 1px solid rgba(232, 201, 122, 0.18);
+  background: #FBF8F1;
+  border: 1px solid var(--line-soft);
   display: grid;
   gap: 6px;
 }
-.price-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--ivory-dim); }
-.price-row strong { color: var(--ivory); font-size: 15px; }
-.price-row.discount strong { color: var(--mint); }
-.price-row.total { border-top: 1px dashed rgba(232, 201, 122, 0.3); padding-top: 8px; margin-top: 2px; font-size: 15px; font-weight: 700; color: var(--gold-bright); }
-.price-row.total strong { font-family: 'Noto Serif KR', 'Pretendard Variable', serif; font-size: 26px; font-weight: 700; color: var(--gold-bright); }
+.price-row { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; color: var(--muted); }
+.price-row strong { color: var(--ink); font-size: 15px; }
+.price-row.discount strong { color: var(--green); }
+.price-row.total { border-top: 1px dashed #D6C7A5; padding-top: 8px; margin-top: 2px; font-size: 15px; font-weight: 700; color: var(--green); }
+.price-row.total strong { font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif; font-size: 26px; font-weight: 700; color: var(--green); }
 /* Payment method selector (demo) */
-.pay-sub { margin: -6px 0 10px; font-size: 13px; color: var(--ivory-dim); }
+.pay-sub { margin: -6px 0 10px; font-size: 13px; color: var(--muted); }
 .pay-methods {
   margin-top: 12px;
   padding: 12px 14px;
   border-radius: 14px;
-  border: 1px solid rgba(232, 201, 122, 0.45);
-  background: rgba(8, 28, 22, 0.45);
+  border: 1px solid #DCC998;
+  background: #FBF7EE;
 }
 .pay-methods-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-.pay-methods-brand { font-family: 'Noto Serif KR', 'Pretendard Variable', serif; font-size: 17px; font-weight: 700; color: var(--gold-bright); }
-.pay-methods-label { font-size: 13px; font-weight: 700; color: var(--ivory-dim); }
+.pay-methods-brand { font-family: 'Noto Serif KR', 'Pretendard Variable', 'Pretendard', serif; font-size: 17px; font-weight: 700; color: var(--green); }
+.pay-methods-label { font-size: 13px; font-weight: 700; color: var(--muted); }
 .method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .method-btn {
   min-height: 48px;
   padding: 8px 10px;
   border-radius: 12px;
-  border: 1px solid var(--velvet-line);
-  background: rgba(8, 28, 22, 0.5);
-  color: var(--ivory-dim);
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: #4C564F;
   font-family: inherit;
   font-size: 14.5px;
   font-weight: 700;
@@ -808,10 +824,10 @@ body {
 }
 .method-btn:active { transform: scale(0.97); }
 .method-btn.active {
-  border-color: var(--gold);
-  background: linear-gradient(135deg, rgba(232, 201, 122, 0.26), rgba(156, 122, 46, 0.18));
-  color: var(--gold-bright);
-  box-shadow: 0 0 0 1px rgba(232, 201, 122, 0.35), 0 6px 16px rgba(3, 10, 8, 0.35);
+  border-color: var(--green);
+  background: var(--green);
+  color: #FFFFFF;
+  box-shadow: 0 6px 14px rgba(30, 70, 53, 0.24);
 }
 .full-btn { width: 100%; margin-top: 12px; min-height: 52px; font-size: 16px; }
 .link-btn { font-family: inherit; cursor: pointer; }
@@ -819,14 +835,14 @@ body {
   margin: 0 0 12px;
   padding: 12px 14px;
   border-radius: 14px;
-  border: 1px solid rgba(232, 201, 122, 0.45);
-  background: rgba(232, 201, 122, 0.10);
+  border: 1px solid #E6D6B2;
+  background: var(--gold-tint);
   font-size: 14px;
   line-height: 1.55;
-  color: var(--ivory);
+  color: var(--ink);
   word-break: keep-all;
 }
-.pay-rule strong { color: var(--gold-bright); }
+.pay-rule strong { color: var(--green); }
 
 @media (max-width: 420px) {
   .product-hero { gap: 12px; padding: 14px; }
@@ -844,14 +860,14 @@ body {
       <svg class="brand-gem" viewBox="0 0 40 40" aria-hidden="true">
         <defs>
           <linearGradient id="gGem" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#fff4cc"/>
-            <stop offset="50%" stop-color="#e8c97a"/>
-            <stop offset="100%" stop-color="#b48932"/>
+            <stop offset="0%" stop-color="#D9BD7E"/>
+            <stop offset="50%" stop-color="#B9934C"/>
+            <stop offset="100%" stop-color="#8A6A2B"/>
           </linearGradient>
         </defs>
         <polygon points="20,4 34,15 20,36 6,15" fill="none" stroke="url(#gGem)" stroke-width="2.2"/>
         <polyline points="6,15 34,15" fill="none" stroke="url(#gGem)" stroke-width="1.6"/>
-        <polyline points="13,15 20,4 27,15 20,36 13,15" fill="rgba(248,231,181,0.14)" stroke="url(#gGem)" stroke-width="1.4"/>
+        <polyline points="13,15 20,4 27,15 20,36 13,15" fill="rgba(185,147,76,0.18)" stroke="url(#gGem)" stroke-width="1.4"/>
       </svg>
       <div class="brand-text">
         <h1>예후 출첵 포인트</h1>
@@ -932,7 +948,7 @@ body {
     <div class="section-card">
       <h2 class="section-title">
         <span id="calTitle"></span>
-        <span style="font-size:14px;color:var(--gold);font-family:'Pretendard',sans-serif;" id="calCount"></span>
+        <span style="font-size:14px;color:var(--gold-ink);font-family:'Pretendard',sans-serif;" id="calCount"></span>
       </h2>
       <div class="cal-grid" id="calGrid"></div>
     </div>
@@ -973,16 +989,16 @@ body {
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <defs>
             <linearGradient id="gKimThumb" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fff4cc"/>
-              <stop offset="55%" stop-color="#e8c97a"/>
-              <stop offset="100%" stop-color="#b48932"/>
+              <stop offset="0%" stop-color="#D9BD7E"/>
+              <stop offset="55%" stop-color="#B9934C"/>
+              <stop offset="100%" stop-color="#8A6A2B"/>
             </linearGradient>
           </defs>
           <path d="M13 33 C13 22 20 12 32 12 C44 12 51 22 51 33" fill="none" stroke="url(#gKimThumb)" stroke-width="2.2" stroke-linecap="round"/>
-          <path d="M20 33 C22 25 27 20 32 19" fill="none" stroke="#9fe0c4" stroke-width="1.8" stroke-linecap="round"/>
-          <path d="M44 33 C42 25 37 20 32 19" fill="none" stroke="#9fe0c4" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M20 33 C22 25 27 20 32 19" fill="none" stroke="#1E4635" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M44 33 C42 25 37 20 32 19" fill="none" stroke="#1E4635" stroke-width="1.8" stroke-linecap="round"/>
           <path d="M32 33 L32 15" fill="none" stroke="url(#gKimThumb)" stroke-width="1.8" stroke-linecap="round"/>
-          <path d="M9 33 H55 C54 46 44 55 32 55 C20 55 10 46 9 33 Z" fill="rgba(232,201,122,0.14)" stroke="url(#gKimThumb)" stroke-width="2.2" stroke-linejoin="round"/>
+          <path d="M9 33 H55 C54 46 44 55 32 55 C20 55 10 46 9 33 Z" fill="rgba(185,147,76,0.16)" stroke="url(#gKimThumb)" stroke-width="2.2" stroke-linejoin="round"/>
           <line x1="7" y1="33" x2="57" y2="33" stroke="url(#gKimThumb)" stroke-width="2.6" stroke-linecap="round"/>
           <line x1="24" y1="58" x2="40" y2="58" stroke="url(#gKimThumb)" stroke-width="2.2" stroke-linecap="round"/>
         </svg>
@@ -1002,12 +1018,12 @@ body {
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <defs>
             <linearGradient id="gMemThumb" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fff4cc"/>
-              <stop offset="55%" stop-color="#e8c97a"/>
-              <stop offset="100%" stop-color="#b48932"/>
+              <stop offset="0%" stop-color="#D9BD7E"/>
+              <stop offset="55%" stop-color="#B9934C"/>
+              <stop offset="100%" stop-color="#8A6A2B"/>
             </linearGradient>
           </defs>
-          <rect x="12" y="9" width="40" height="34" rx="4" fill="rgba(232,201,122,0.12)" stroke="url(#gMemThumb)" stroke-width="2.2"/>
+          <rect x="12" y="9" width="40" height="34" rx="4" fill="rgba(185,147,76,0.10)" stroke="url(#gMemThumb)" stroke-width="2.2"/>
           <circle cx="32" cy="23" r="6" fill="none" stroke="url(#gMemThumb)" stroke-width="2"/>
           <path d="M21 37 C23 31 28 29 32 29 C36 29 41 31 43 37" fill="none" stroke="url(#gMemThumb)" stroke-width="2" stroke-linecap="round"/>
           <line x1="32" y1="43" x2="32" y2="49" stroke="url(#gMemThumb)" stroke-width="2.2"/>
@@ -1029,15 +1045,15 @@ body {
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <defs>
             <linearGradient id="gGemBoxThumb" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fff4cc"/>
-              <stop offset="55%" stop-color="#e8c97a"/>
-              <stop offset="100%" stop-color="#b48932"/>
+              <stop offset="0%" stop-color="#D9BD7E"/>
+              <stop offset="55%" stop-color="#B9934C"/>
+              <stop offset="100%" stop-color="#8A6A2B"/>
             </linearGradient>
           </defs>
-          <polygon points="32,7 46,19 32,37 18,19" fill="rgba(248,231,181,0.14)" stroke="url(#gGemBoxThumb)" stroke-width="2.2" stroke-linejoin="round"/>
+          <polygon points="32,7 46,19 32,37 18,19" fill="rgba(185,147,76,0.18)" stroke="url(#gGemBoxThumb)" stroke-width="2.2" stroke-linejoin="round"/>
           <polyline points="18,19 46,19" fill="none" stroke="url(#gGemBoxThumb)" stroke-width="1.6"/>
           <polyline points="26,19 32,7 38,19 32,37 26,19" fill="none" stroke="url(#gGemBoxThumb)" stroke-width="1.4"/>
-          <rect x="15" y="44" width="34" height="13" rx="2.5" fill="rgba(232,201,122,0.10)" stroke="url(#gGemBoxThumb)" stroke-width="2.2"/>
+          <rect x="15" y="44" width="34" height="13" rx="2.5" fill="rgba(185,147,76,0.08)" stroke="url(#gGemBoxThumb)" stroke-width="2.2"/>
           <line x1="15" y1="48.5" x2="49" y2="48.5" stroke="url(#gGemBoxThumb)" stroke-width="1.4"/>
         </svg>
       </span>
@@ -1066,18 +1082,18 @@ body {
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <defs>
             <linearGradient id="gKimDetail" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="#fff4cc"/>
-              <stop offset="55%" stop-color="#e8c97a"/>
-              <stop offset="100%" stop-color="#b48932"/>
+              <stop offset="0%" stop-color="#D9BD7E"/>
+              <stop offset="55%" stop-color="#B9934C"/>
+              <stop offset="100%" stop-color="#8A6A2B"/>
             </linearGradient>
           </defs>
-          <path d="M11 8.5 l1.7 4.6 4.6 1.7 -4.6 1.7 -1.7 4.6 -1.7 -4.6 -4.6 -1.7 4.6 -1.7 Z" fill="#f8e7b5" opacity="0.9"/>
-          <path d="M55 6 l1.2 3.3 3.3 1.2 -3.3 1.2 -1.2 3.3 -1.2 -3.3 -3.3 -1.2 3.3 -1.2 Z" fill="#9fe0c4" opacity="0.9"/>
+          <path d="M11 8.5 l1.7 4.6 4.6 1.7 -4.6 1.7 -1.7 4.6 -1.7 -4.6 -4.6 -1.7 4.6 -1.7 Z" fill="#C8A45D" opacity="0.9"/>
+          <path d="M55 6 l1.2 3.3 3.3 1.2 -3.3 1.2 -1.2 3.3 -1.2 -3.3 -3.3 -1.2 3.3 -1.2 Z" fill="#1E4635" opacity="0.9"/>
           <path d="M13 35 C13 24 20 15 32 15 C44 15 51 24 51 35" fill="none" stroke="url(#gKimDetail)" stroke-width="2.4" stroke-linecap="round"/>
-          <path d="M20 35 C22 27 27 22 32 21" fill="none" stroke="#9fe0c4" stroke-width="1.9" stroke-linecap="round"/>
-          <path d="M44 35 C42 27 37 22 32 21" fill="none" stroke="#9fe0c4" stroke-width="1.9" stroke-linecap="round"/>
+          <path d="M20 35 C22 27 27 22 32 21" fill="none" stroke="#1E4635" stroke-width="1.9" stroke-linecap="round"/>
+          <path d="M44 35 C42 27 37 22 32 21" fill="none" stroke="#1E4635" stroke-width="1.9" stroke-linecap="round"/>
           <path d="M32 35 L32 18" fill="none" stroke="url(#gKimDetail)" stroke-width="1.9" stroke-linecap="round"/>
-          <path d="M9 35 H55 C54 48 44 57 32 57 C20 57 10 48 9 35 Z" fill="rgba(232,201,122,0.14)" stroke="url(#gKimDetail)" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M9 35 H55 C54 48 44 57 32 57 C20 57 10 48 9 35 Z" fill="rgba(185,147,76,0.16)" stroke="url(#gKimDetail)" stroke-width="2.4" stroke-linejoin="round"/>
           <line x1="7" y1="35" x2="57" y2="35" stroke="url(#gKimDetail)" stroke-width="2.8" stroke-linecap="round"/>
           <line x1="24" y1="60" x2="40" y2="60" stroke="url(#gKimDetail)" stroke-width="2.2" stroke-linecap="round"/>
         </svg>
@@ -1271,11 +1287,11 @@ body {
   function diamondSvg(filled) {
     if (filled) {
       return '<svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">' +
-        '<polygon points="12,2 21,9 12,22 3,9" fill="#f8e7b5" stroke="#cfa349" stroke-width="1.3"/>' +
-        '<polyline points="7.5,11.5 10.6,14.6 16.5,8.7" fill="none" stroke="#0d2b22" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+        '<polygon points="12,2 21,9 12,22 3,9" fill="#C8A45D" stroke="#8A6A2B" stroke-width="1.3"/>' +
+        '<polyline points="7.5,11.5 10.6,14.6 16.5,8.7" fill="none" stroke="#163628" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg>';
     }
     return '<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">' +
-      '<polygon points="12,3 20,9.5 12,21 4,9.5" fill="none" stroke="rgba(232,201,122,0.45)" stroke-width="1.5"/></svg>';
+      '<polygon points="12,3 20,9.5 12,21 4,9.5" fill="none" stroke="#C9B27E" stroke-width="1.5"/></svg>';
   }
 
   let toastTimer = null;

@@ -511,6 +511,27 @@ body {
   font-weight: 600;
 }
 
+/* 사전장례의향서 바로가기 (미션 카드 안 보조 링크 · 완료 여부와 무관하게 항상 표시) */
+.intent-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 8px;
+  min-height: 40px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--gold-light);
+  background: var(--gold-tint);
+  color: var(--gold-ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.intent-link:active { transform: scale(0.96); background: var(--gold-tint-strong); }
+
 /* Legal notice footer */
 .footer-note {
   margin-top: 18px;
@@ -956,9 +977,10 @@ body {
 
   <section class="section-card">
     <h2 class="section-title">예후라이프 상담 · 안내</h2>
-    <p class="item-sub" style="margin-top:0;">포인트 사용·사전장례의향서·생체보석 상담은 대표번호로 바로 연결돼요.</p>
+    <p class="item-sub" style="margin-top:0;">포인트 사용·사전장례의향서·생체보석 상담은 대표번호로 바로 연결돼요. 무료 사전장례의향서는 아래 버튼에서 바로 작성할 수 있어요.</p>
     <div class="link-row">
       <a class="mini-link" href="tel:1811-8211">대표번호 1811-8211</a>
+      <a class="mini-link" href="https://yehulife-cpu.github.io/memorial-intent/" target="_blank" rel="noopener">무료 사전장례의향서</a>
       <a class="mini-link" href="https://youtube.com/@%EC%A0%95%EC%84%A0%EC%9C%A0%EC%98%88%ED%9B%84" target="_blank" rel="noopener">유튜브 채널 보기</a>
     </div>
   </section>
@@ -1178,6 +1200,9 @@ body {
 
 <script>
 (function () {
+  // 무료 사전장례의향서 독립 페이지 (새 창으로 열림)
+  const INTENT_URL = 'https://yehulife-cpu.github.io/memorial-intent/';
+
   const MISSIONS = [
     { id: 'intent',  title: '사전장례의향서 작성', sub: '내 마지막 의사를 미리 남겨 두면 바로 적립', pts: 5000 },
     { id: 'invite',  title: '가족·지인 1명 초대', sub: '함께 준비하는 분과 링크를 나누면 둘 다 적립', pts: 3000 },
@@ -1402,10 +1427,16 @@ body {
       const done = localStorage.getItem(K_MISSION + m.id) === '1';
       const row = document.createElement('div');
       row.className = 'item-row';
+      // 사전장례의향서 미션 카드에는 완료 여부와 관계없이 의향서 페이지 바로가기를 둔다.
+      const intentLink = m.id === 'intent'
+        ? '<a class="intent-link" href="' + INTENT_URL + '" target="_blank" rel="noopener" aria-label="' + (done ? '의향서 보기' : '의향서 작성하러 가기') + ' (새 창)">' +
+            (done ? '의향서 보기' : '작성하러 가기') + ' <span aria-hidden="true">↗</span></a>'
+        : '';
       row.innerHTML =
         '<div class="item-info">' +
           '<p class="item-title">' + m.title + '</p>' +
           '<p class="item-sub">' + m.sub + '</p>' +
+          intentLink +
         '</div>';
       const b = document.createElement('button');
       b.type = 'button';

@@ -511,10 +511,11 @@ body {
   font-weight: 600;
 }
 
-/* 사전장례의향서 바로가기 (미션 카드 안 보조 링크 · 완료 여부와 무관하게 항상 표시) */
+/* 미션 카드 안 보조 버튼 (사전장례의향서 바로가기 · 초대 링크 복사 · 유튜브/숏츠 열기 · 완료 여부와 무관하게 항상 표시) */
 .intent-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 4px;
   margin-top: 8px;
   min-height: 40px;
@@ -523,11 +524,16 @@ body {
   border: 1px solid var(--gold-light);
   background: var(--gold-tint);
   color: var(--gold-ink);
+  font-family: inherit;
   font-size: 14px;
   font-weight: 700;
   line-height: 1.2;
   text-decoration: none;
   white-space: nowrap;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .intent-link:active { transform: scale(0.96); background: var(--gold-tint-strong); }
@@ -1202,6 +1208,11 @@ body {
 (function () {
   // 무료 사전장례의향서 독립 페이지 (새 창으로 열림)
   const INTENT_URL = 'https://yehulife-cpu.github.io/memorial-intent/';
+  // 출첵 페이지 주소·초대 공유 문구, 유튜브 채널 주소
+  const CHECKIN_URL = 'https://yehulife-cpu.github.io/yehu-checkin/';
+  const INVITE_SHARE_TEXT = '예후라이프 출석체크 포인트 · 무료 사전장례의향서 함께 준비해요\n' + CHECKIN_URL;
+  const YOUTUBE_URL = 'https://youtube.com/@%EC%A0%95%EC%84%A0%EC%9C%A0%EC%98%88%ED%9B%84';
+  const YOUTUBE_SHORTS_URL = YOUTUBE_URL + '/shorts';
 
   const MISSIONS = [
     { id: 'intent',  title: '사전장례의향서 작성', sub: '내 마지막 의사를 미리 남겨 두면 바로 적립', pts: 5000 },
@@ -1328,6 +1339,48 @@ body {
     toastTimer = setTimeout(() => el.classList.remove('show'), 2300);
   }
 
+  // 초대 링크 복사: 클립보드 API → 실패 시 숨은 textarea + execCommand('copy') 폴백
+  function copyTextFallback(text) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.left = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      return navigator.clipboard.writeText(text).then(
+        function () { return true; },
+        function () { return copyTextFallback(text); }
+      );
+    }
+    return Promise.resolve(copyTextFallback(text));
+  }
+
+  function onInviteClick() {
+    copyText(INVITE_SHARE_TEXT).then(function (ok) {
+      showToast(ok
+        ? '초대 링크가 복사됐어요! 카톡에 붙여넣어 보내세요.'
+        : '복사가 막혔어요. 주소를 길게 눌러 복사해 주세요.');
+    });
+    // 공유 시트를 지원하는 모바일 브라우저에서는 공유 창도 함께 연다. 취소는 조용히 무시.
+    if (typeof navigator.share === 'function') {
+      try {
+        navigator.share({ title: '예후라이프 출첵 포인트', text: INVITE_SHARE_TEXT }).catch(function () {});
+      } catch (e) {}
+    }
+  }
+
   let modalAction = null;
   function openModal(title, desc, okText, onOk) {
     document.getElementById('modalTitle').textContent = title;
@@ -1427,17 +1480,26 @@ body {
       const done = localStorage.getItem(K_MISSION + m.id) === '1';
       const row = document.createElement('div');
       row.className = 'item-row';
-      // 사전장례의향서 미션 카드에는 완료 여부와 관계없이 의향서 페이지 바로가기를 둔다.
-      const intentLink = m.id === 'intent'
-        ? '<a class="intent-link" href="' + INTENT_URL + '" target="_blank" rel="noopener" aria-label="' + (done ? '의향서 보기' : '의향서 작성하러 가기') + ' (새 창)">' +
-            (done ? '의향서 보기' : '작성하러 가기') + ' <span aria-hidden="true">↗</span></a>'
-        : '';
+      // 4개 미션 카드 모두 완료 여부와 관계없이 보조 버튼을 항상 둔다.
+      let extraLink = '';
+      if (m.id === 'intent') {
+        extraLink = '<a class="intent-link" href="' + INTENT_URL + '" target="_blank" rel="noopener" aria-label="' + (done ? '의향서 보기' : '의향서 작성하러 가기') + ' (새 창)">' +
+            (done ? '의향서 보기' : '작성하러 가기') + ' <span aria-hidden="true">↗</span></a>';
+      } else if (m.id === 'invite') {
+        extraLink = '<button type="button" class="intent-link js-invite-copy" aria-label="초대 링크 복사">초대 링크 복사</button>';
+      } else if (m.id === 'youtube') {
+        extraLink = '<a class="intent-link" href="' + YOUTUBE_URL + '" target="_blank" rel="noopener" aria-label="유튜브 채널 열기 (새 창)">채널 열기 <span aria-hidden="true">↗</span></a>';
+      } else if (m.id === 'shorts') {
+        extraLink = '<a class="intent-link" href="' + YOUTUBE_SHORTS_URL + '" target="_blank" rel="noopener" aria-label="오늘의 숏츠 보기 (새 창)">숏츠 보기 <span aria-hidden="true">↗</span></a>';
+      }
       row.innerHTML =
         '<div class="item-info">' +
           '<p class="item-title">' + m.title + '</p>' +
           '<p class="item-sub">' + m.sub + '</p>' +
-          intentLink +
+          extraLink +
         '</div>';
+      const inviteBtn = row.querySelector('.js-invite-copy');
+      if (inviteBtn) inviteBtn.addEventListener('click', onInviteClick);
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'action-btn' + (done ? ' done' : ' primary');
